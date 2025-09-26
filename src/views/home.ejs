@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <h1><%= title %></h1>
+            <p class="welcome-message">Welcome back, <%= username %>!</p>
+        </header>
+
+        <main class="dashboard">
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>Projects</h3>
+                    <p class="stat-number"><%= stats.projects %></p>
+                </div>
+                <div class="stat-card">
+                    <h3>Tasks</h3>
+                    <p class="stat-number"><%= stats.tasks %></p>
+                </div>
+                <div class="stat-card">
+                    <h3>Messages</h3>
+                    <p class="stat-number"><%= stats.messages %></p>
+                </div>
+            </section>
+
+            <section class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div class="button-group">
+                    <button class="action-button">New Project</button>
+                    <button class="action-button">Add Task</button>
+                    <button class="action-button">Send Message</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2025 Your Dashboard. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
